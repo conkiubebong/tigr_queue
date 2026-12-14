@@ -6,30 +6,31 @@ Install `tigr-queue` with `daomai install tigr-queue` and import `queue`. There 
 
 | Task | Public API | Source |
 | --- | --- | --- |
-| Queue strings in insertion order with a fixed maximum capacity | `Queue(capacity)`, `push`, `pop` | `queue.tg` |
-| Detect backpressure or inspect queue occupancy | `push`, `size`, `is_full`, `is_empty` | `queue.tg` |
-| Discard queued work while retaining capacity | `clear` | `queue.tg` |
+| Queue strings in insertion order with a fixed maximum capacity | `Queue(capacity)`, `push`, `pop` | `queue/__init__.tg` |
+| Detect backpressure or inspect queue occupancy | `push`, `size`, `is_full`, `is_empty` | `queue/__init__.tg` |
+| Discard queued work while retaining capacity | `clear` | `queue/__init__.tg` |
 
 Use this queue in single-threaded cooperative code. If empty strings are valid items, check `is_empty()` before `pop()` because an empty queue returns the same string.
 
-See the [consumer example](README.md#import).
-
-Generated from the current .tg source tree for **tigr-queue**.
+See the [usage page](docs/usage.md).
 
 - Distribution/import identifiers: `queue`
 
 ## Source ownership
 
-- `queue.tg`
+- `queue/__init__.tg`
 
 ## Public API
 
-- `queue.tg` — `clear(self)`
-- `queue.tg` — `is_empty(self)`
-- `queue.tg` — `is_full(self)`
-- `queue.tg` — `pop(self)`
-- `queue.tg` — `push(self, value: str)`
-- `queue.tg` — `size(self)`
+`queue/__init__.tg`: class `Queue`
+
+- `Queue(capacity: int)`
+- `clear(self)`
+- `is_empty(self)`
+- `is_full(self)`
+- `pop(self)`
+- `push(self, value: str)`
+- `size(self)`
 
 ## Dependencies
 
