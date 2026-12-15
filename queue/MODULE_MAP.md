@@ -2,7 +2,7 @@
 
 ## Capabilities
 
-Install `tigr-queue` with `daomai install tigr-queue` and import `queue`. There are no external module dependencies. The release declares Windows x64 and Linux x64.
+Install `tigr_queue` with `daomai install tigr_queue` and import `queue`. There are no external module dependencies. The release declares Windows x64 and Linux x64.
 
 | Task | Public API | Source |
 | --- | --- | --- |

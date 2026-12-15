@@ -1,4 +1,4 @@
-# tigr-queue documentation
+# tigr_queue documentation
 
 - [Using the queue](usage.md): creating a queue, backpressure, empty values, API reference.
 

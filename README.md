@@ -1,11 +1,11 @@
-# tigr-queue
+# tigr_queue
 
 Bounded FIFO queue of strings with explicit backpressure for cooperative Tigr workers. Written in Tigr, with no dependencies and no OS threads. Declared for Windows x64 and Linux x64.
 
 ## Install
 
 ```
-daomai install tigr-queue
+daomai install tigr_queue
 ```
 
 ## Quick start

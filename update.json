@@ -1,5 +1,5 @@
 {
-  "name": "tigr-queue",
+  "name": "tigr_queue",
   "description": "Bounded FIFO queue with explicit backpressure for cooperative Tigr workers.",
   "latest": "v0.1.5",
   "versions": {

@@ -1,6 +1,6 @@
 # Using the queue
 
-Install with `daomai install tigr-queue`, then import `Queue` from `queue`.
+Install with `daomai install tigr_queue`, then import `Queue` from `queue`.
 
 ## Create a queue
 
