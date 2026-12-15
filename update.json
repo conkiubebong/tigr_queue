@@ -4,8 +4,16 @@
   "summary": "Bounded FIFO queue of strings with explicit backpressure for cooperative Tigr workers; no OS threads, no dependencies.",
   "domain": "concurrency-utils",
   "use_when": "Use it to hand work between cooperative tasks with a size limit; use tigr_task for channels and scheduling.",
-  "keywords": ["queue", "fifo", "bounded", "backpressure", "buffer", "producer consumer", "worker"],
-  "latest": "v0.2.0",
+  "keywords": [
+    "queue",
+    "fifo",
+    "bounded",
+    "backpressure",
+    "buffer",
+    "producer consumer",
+    "worker"
+  ],
+  "latest": "v0.2.1",
   "versions": {
     "v0.1.5": {
       "url": "https://github.com/conkiubebong/tigr-queue/releases/download/v0.1.5/tigr-queue-v0.1.5.zip",
@@ -15,6 +23,12 @@
     },
     "v0.2.0": {
       "url": "https://github.com/conkiubebong/tigr_queue/releases/download/v0.2.0/tigr_queue-v0.2.0.zip",
+      "sha256": "e4c41fc9f0cb84862fa4a9c5681118e78bab62d0c0fb4dcbe25b98a31c316a08",
+      "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.2.1": {
+      "url": "https://github.com/conkiubebong/tigr_queue/releases/download/v0.2.1/tigr_queue-v0.2.1.zip",
       "sha256": "e4c41fc9f0cb84862fa4a9c5681118e78bab62d0c0fb4dcbe25b98a31c316a08",
       "date": "2026-12-15",
       "dependencies": {}
