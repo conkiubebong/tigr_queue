@@ -1,6 +1,6 @@
 from queue import Queue
 
-print("tigr-queue smoke test")
+print("tigr_queue smoke test")
 q = Queue(2)
 assert q.is_empty()
 assert q.push("first")
