@@ -1,12 +1,18 @@
 {
   "name": "tigr_queue",
   "description": "Bounded FIFO queue with explicit backpressure for cooperative Tigr workers.",
-  "latest": "v0.1.5",
+  "latest": "v0.2.0",
   "versions": {
     "v0.1.5": {
       "url": "https://github.com/conkiubebong/tigr-queue/releases/download/v0.1.5/tigr-queue-v0.1.5.zip",
       "sha256": "58ff10ec8db706fa7e980211baeb46bcf214bd3d49d6693bb822ed73b22038b6",
       "date": "2026-12-11",
+      "dependencies": {}
+    },
+    "v0.2.0": {
+      "url": "https://github.com/conkiubebong/tigr_queue/releases/download/v0.2.0/tigr_queue-v0.2.0.zip",
+      "sha256": "e4c41fc9f0cb84862fa4a9c5681118e78bab62d0c0fb4dcbe25b98a31c316a08",
+      "date": "2026-12-15",
       "dependencies": {}
     }
   },
@@ -14,7 +20,6 @@
     "queue"
   ],
   "verified_targets": [
-    "windows-x64",
-    "linux-x64"
+    "windows-x64"
   ]
 }
